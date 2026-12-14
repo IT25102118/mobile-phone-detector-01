@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile Phone Detector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Mobile Phone Detector</h1>
+
+    <div class="controls">
+      <input
+        type="file"
+        id="imageInput"
+        accept="image/jpeg,image/png,image/webp"
+        hidden
+      >
+      <button type="button" id="uploadBtn">Enter or Upload</button>
+    </div>
+
+    <p id="statusMessage" class="status" aria-live="polite">Ready. Select an image to detect mobile phones.</p>
+
+    <div id="resultArea" class="result-area" hidden>
+      <canvas id="detectionCanvas"></canvas>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd@2.2.3/dist/coco-ssd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
